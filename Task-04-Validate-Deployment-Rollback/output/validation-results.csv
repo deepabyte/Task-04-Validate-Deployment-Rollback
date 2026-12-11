@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Deployment successful,All validation checks passed,PASS,output/deployed-data.csv
+T02,Missing or empty input,Deployment rejected,Input is empty,PASS,logs/deployment.log
+T03,Constraint violation,Deployment rejected and rollback completed,Duration cannot be negative,PASS,logs/rollback.log
